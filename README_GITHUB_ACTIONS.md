@@ -21,7 +21,7 @@ En tu repositorio de GitHub ve a **Settings → Secrets and variables → Action
 - `KEY_PASSWORD`: contraseña de la llave privada.
 
 ## 3. Disparar compilaciones
-- **APK Debug universal (con FreeRDP 3.x nativo):** haz `push` a la rama `main`. Descarga el artefacto `nexordp-universal-apk-main` desde la pestaña **Actions**.
+- **APK Debug universal (con FreeRDP 3.x nativo):** haz `push` a la rama `main`. Descarga el artefacto `windows7-universal-apk-main` desde la pestaña **Actions**. También puedes lanzarlo manualmente con **Run workflow** (desactivando `enable_native_rdp` si quieres un APK de prueba de UI en ~2 minutos).
 - **APK Release firmado + GitHub Release:** crea y sube un tag semántico:
   ```bash
   git tag v1.0.0
