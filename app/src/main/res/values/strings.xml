@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Windows 7</string>
+    <string name="app_tagline">Aero Glass · Control remoto universal y escáner LAN</string>
+    <string name="nav_connections">Equipos</string>
+    <string name="nav_lan_scanner">Red LAN</string>
+    <string name="nav_sessions">Sesiones</string>
+    <string name="nav_pairing">QR TV</string>
+    <string name="nav_tools">Motor</string>
+    <string name="action_new_connection">Nuevo equipo</string>
+    <string name="action_connect">Conectar</string>
+    <string name="action_wake">Encender (WoL)</string>
+    <string name="action_survival_mode">Modo Supervivencia</string>
+    <string name="action_unlock">Desbloquear</string>
+    <string name="lock_title">Bóveda Windows 7</string>
+    <string name="lock_subtitle">Introduce tu PIN o usa biometría para acceder a tus credenciales cifradas con AES-256.</string>
+    <string name="empty_connections_title">Sin equipos guardados</string>
+    <string name="empty_connections_desc">Usa el Escáner LAN para descubrir PCs automáticamente o añade un equipo Windows, Windows 365 o Linux xRDP.</string>
+    <string name="empty_sessions_title">Sin sesiones activas</string>
+    <string name="empty_sessions_desc">Conecta un equipo desde Equipos o Red LAN para abrir varias sesiones en pestañas.</string>
+</resources>

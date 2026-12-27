@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexo_bg">#FF050B16</color>
+    <color name="nexo_surface">#FF0D1A2F</color>
+    <color name="nexo_primary">#FF4CC9F0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

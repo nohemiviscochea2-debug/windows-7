@@ -1,0 +1,6 @@
+{
+  "name": "Windows 7",
+  "description": "Cliente remoto universal con interfaz Aero Glass oscuro, animaciones de cristal, escáner LAN automático y monitor ping en vivo para Android y Android TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
